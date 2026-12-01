@@ -118,6 +118,10 @@
       "sort": "slug"
     },
     {
+      "type": "responsive-banner",
+      "img": "/img/uploads/arte-12-26-4.jpeg"
+    },
+    {
       "type": "dynamic-showcase",
       "load_more": true,
       "sort": "sales"
