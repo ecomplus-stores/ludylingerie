@@ -87,7 +87,7 @@
     },
     {
       "type": "responsive-banner",
-      "img": "/img/uploads/arte-12-2.jpg"
+      "img": "/img/uploads/arte-12-7.jpg"
     },
     {
       "type": "collection-shelf",
@@ -96,10 +96,6 @@
       "page": 3,
       "collection_id": "62c48b88eb85911216770b50:categories:Linha Trifil:/zonnatrifil",
       "headless": true
-    },
-    {
-      "type": "responsive-banner",
-      "img": "/img/uploads/arte-12-7.jpg"
     },
     {
       "type": "collection-shelf",
