@@ -109,6 +109,10 @@
       "collection_id": "67e462193b75ec550cd4614a:categories:Mais Vendidas:/mais-vendidas"
     },
     {
+      "type": "responsive-banner",
+      "img": "/img/uploads/arte-12-1.jpg"
+    },
+    {
       "type": "dynamic-showcase",
       "load_more": true,
       "sort": "sales"
