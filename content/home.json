@@ -109,6 +109,14 @@
       "img": "/img/uploads/arte-12-1.jpg"
     },
     {
+      "type": "collection-shelf",
+      "shuffle": true,
+      "limit": 12,
+      "page": 2,
+      "collection_id": "6564e6a92cd6b65959bf5ea7:categories:Rendas:/rendas",
+      "headless": true
+    },
+    {
       "type": "dynamic-showcase",
       "load_more": true,
       "sort": "sales"
