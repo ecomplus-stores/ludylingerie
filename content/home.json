@@ -114,7 +114,8 @@
       "limit": 12,
       "page": 2,
       "collection_id": "6564e6a92cd6b65959bf5ea7:categories:Rendas:/rendas",
-      "headless": true
+      "headless": true,
+      "sort": "slug"
     },
     {
       "type": "dynamic-showcase",
