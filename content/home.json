@@ -25,6 +25,10 @@
       "description": "\"Vista-se de amor, confiança e autoestima\""
     },
     {
+      "type": "info-bar",
+      "enabled": true
+    },
+    {
       "type": "dynamic-showcase",
       "load_more": true,
       "sort": "sales"
