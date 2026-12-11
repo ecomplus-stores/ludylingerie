@@ -109,6 +109,10 @@
       "img": "/img/uploads/arte-12-1.jpg"
     },
     {
+      "type": "responsive-banner",
+      "img": "/img/uploads/sutia-novo-rivali.jpeg"
+    },
+    {
       "type": "collection-shelf",
       "shuffle": true,
       "limit": 12,
